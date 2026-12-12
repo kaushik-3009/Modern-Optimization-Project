@@ -1,0 +1,8 @@
+accuracy,macro_f1,balanced_accuracy,macro_auroc,model,total_parameters,trainable_parameters,trainable_percentage,total_components,active_components,inactive_components,sparsity_percentage,mean_effective_rank
+0.6643,0.2076,0.2074,0.7929,Linear_Probe,5526151,1351,0.0244,0,0,0,,
+0.7436,0.5084,0.4994,0.9235,Standard_LoRA,5563015,38215,0.6869,96,96,0,0.0,4.0
+0.3162,0.2026,0.3041,0.7498,Unregularized_Rank8,5599879,75079,1.3407,192,192,0,0.0,8.0
+0.3132,0.2006,0.2976,0.7493,L2_LoRA,5599879,75079,1.3407,192,192,0,0.0,8.0
+0.3302,0.2007,0.297,0.7504,Subgradient_LoRA,5599879,75079,1.3407,192,192,0,0.0,8.0
+0.3302,0.2007,0.297,0.7504,Proximal_LoRA,5599879,75079,1.3407,192,192,0,0.0,8.0
+0.6399,0.4561,0.5572,0.902,Optimized_LoRA,5599879,75079,1.3407,192,192,0,0.0,8.0
